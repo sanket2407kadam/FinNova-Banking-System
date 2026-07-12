@@ -1,6 +1,5 @@
 # 💳 FinNova - Digital Banking System
 
-![FinNova Banner](https://via.placeholder.com/1200x400?text=FinNova+Digital+Banking+System)
 
 ## 📌 Overview
 
