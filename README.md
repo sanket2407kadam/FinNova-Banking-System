@@ -217,21 +217,6 @@ database/finnova_db.sql
 
 ---
 
-# 📸 Application Screenshots
-
-(Add your screenshots here)
-
-```
-screenshots/
-│
-├── login.png
-├── dashboard.png
-├── account.png
-└── transactions.png
-```
-
----
-
 # 🔮 Future Enhancements
 
 * Online Bill Payments
@@ -267,11 +252,6 @@ Java Full Stack Developer
 Skills:
 Java | Spring Boot | React.js | PostgreSQL | REST API | Hibernate
 
-GitHub:
-https://github.com/yourusername
-
-LinkedIn:
-https://linkedin.com/in/your-profile
 
 ---
 
